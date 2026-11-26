@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gonzaga_Edgian_AboutMySelf</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf4ff;
+            color: #1c2e4a;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #073b78;
+            padding: 18px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h2 {
+            color: white;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 8px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #80d4ff;
+        }
+
+        .home {
+            background: linear-gradient(135deg, #0755a5, #168bd4);
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .home-content {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .profile {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-bottom: 20px;
+        }
+
+        .home h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .home p {
+            margin: 20px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: white;
+            color: #0755a5;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #b9e3ff;
+        }
+
+        .section {
+            padding: 55px 20px;
+            text-align: center;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .section h2 {
+            color: #0755a5;
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+
+        .section h3 {
+            margin: 15px 0;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            margin: 15px auto;
+            border-radius: 15px;
+            max-width: 450px;
+            width: 100%;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+
+        .emoji {
+            font-size: 45px;
+        }
+
+        footer {
+            background-color: #073b78;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+
+            nav ul {
+                justify-content: center;
+            }
+
+            .home h1 {
+                font-size: 25px;
+            }
+
+            .section {
+                padding: 35px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2> hey ! i'm jeyan welcome to my Personal Website !!</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#goals">My Goals</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="home">
+        <div class="home-content">
+
+           <img src="picture.jpg" width="100" height="130">
+            <h1>Hello! I'm Edgian C. Gonzaga</h1>
+            <h3>Welcome to My Personal Website!</h3>
+
+            <p>
+                Hello! I am a student at CHMSU Alijis
+                currently studying Information Technology.
+                I enjoy learning new things and exploring technology.
+            </p>
+
+            <a href="#about" class="btn">Learn More About Me</a>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Me</h2>
+
+        <p>
+            My name is Edgian C. Gonzaga. I am an Information
+            Technology student at Carlos Hilado Memorial State
+            University - Alijis Campus.
+            I am interested in computers, technology, and programming.
+            I enjoy learning new things and improving my abilities.
+        </p>
+
+        <h3>Educational Background</h3>
+
+        <div class="card"> 
+            <p><b>College:</b> CHMSU Alijis Campus</p>
+            <p><b>Course:</b> Bachelor of Science in Information Technology SY-2026 to present</p>
+        </div>
+    </section>
+
+    <section id="gallery" class="section">
+        <h2>My Hobbies and Interests</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <span class="emoji">🎮</span>
+                <h3>Playing Online Games</h3>
+                <p>I enjoy playing online games during my free time.</p>
+            </div>
+
+            <div class="card">
+                <span class="emoji">🎵</span>
+                <h3>Listening to Music</h3>
+                <p>I love listening to music because it helps me relax.</p>
+            </div>
+
+            <div class="card">
+                <span class="emoji">🎬</span>
+                <h3>Watching Movies</h3>
+                <p>I enjoy watching movies for entertainment and my favorite one is obssesion.</p>
+            </div>
+
+            <div class="card">
+                <span class="emoji">👥</span>
+                <h3>Spending Time with Friends</h3>
+                <p>I enjoy bonding and making memories with my friends specially my friends in high school.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <h2>My Skills</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <h3>💻 Basic Computer Skills</h3>
+                <p>I can use computers and perform basic computer tasks.</p>
+            </div>
+
+            <div class="card">
+                <h3>⌨️ Basic Programming</h3>
+                <p>I have basic knowledge of HTML, CSS, JAVA, C, PYTHON, and programming.</p>
+            </div>
+
+            <div class="card">
+                <h3>🧠 Problem Solving</h3>
+                <p>I try to find solutions when facing challenges.</p>
+            </div>
+
+            <div class="card">
+                <h3>🗣️ Communication</h3>
+                <p>I can communicate and share ideas with other people.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="goals" class="section">
+        <h2>My Goals</h2>
+
+        <div class="card">
+            <h3>Short Term Goals</h3>
+            <p>
+                My short term goal is to improve my knowledge
+                and skills in programming, learn more about
+                technology, and perform well in my studies hehe.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Long Term Goals</h3>
+            <p>
+                My long-term goal is to graduate from college here in CHMSU ALIJIS,
+                become a successful IT professional, and build
+                a good future for myself and my family.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Future Career</h3>
+            <p>
+                I aspire to become a successful IT professional
+                and use my knowledge and skills to create
+                useful technology solutions.
+            </p>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+
+        <div class="card">
+            <p>📧 Email: edgiangonzaga21@email.com</p>
+            <p>📍 Location: Murcia, Negros Occidental</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Thank you for visiting my personal website!</p>
+        <p>© 2026 Edgian C. Gonzaga</p>
+    </footer>
+
+</body>
+</html>
